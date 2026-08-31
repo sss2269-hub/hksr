@@ -1,0 +1,7 @@
+{
+  "decision": "accept",
+  "reviewed_by": "independent-final-visual-qa-worker",
+  "metric_report": "look-continuity-final.json",
+  "evidence": "Normal-size labeled loop and extended contact sheet show stable baseline, identity and perceived body scale. Area-ratio outliers come from front-versus-profile hair and halo silhouette changes; no conspicuous snap, registration jump, broken attachment or direction reversal is visible."
+}
+

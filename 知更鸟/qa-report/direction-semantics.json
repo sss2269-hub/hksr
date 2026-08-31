@@ -1,0 +1,25 @@
+{
+  "ok": true,
+  "reviewed_by": "independent-final-visual-qa-worker",
+  "visual_qa": "pass",
+  "qa_note": "Identity and motion stay consistent across all standard rows; the clockwise look loop has clear cardinals and only subtle intermediate-axis warnings.",
+  "directions": [
+    {"direction":"000","verdict":"pass","expected":"up","observed":"up","horizontalEvidence":"centered with no lateral claim","verticalEvidence":"raised eyes and open upward face","reason":"clear up cardinal"},
+    {"direction":"022.5","verdict":"pass","expected":"up-right","observed":"up-right","horizontalEvidence":"nose and face surface bias screen-right","verticalEvidence":"eyes and chin lift","reason":"both diagonal axes are visible"},
+    {"direction":"045","verdict":"warning","expected":"up-right","observed":"up-right with subtle vertical cue","horizontalEvidence":"clear screen-right three-quarter turn","verticalEvidence":"up cue is carried mainly by eyes","reason":"blind vertical vote was ambiguous but labeled loop stays in the correct quadrant"},
+    {"direction":"067.5","verdict":"warning","expected":"up-right","observed":"up-right with subtle vertical cue","horizontalEvidence":"clear screen-right head turn","verticalEvidence":"slightly raised eyes and face pitch","reason":"blind vertical vote was ambiguous; labeled ordered loop remains coherent"},
+    {"direction":"090","verdict":"pass","expected":"right","observed":"right","horizontalEvidence":"nose, mouth and face plane point screen-right","verticalEvidence":"level gaze","reason":"clear right cardinal"},
+    {"direction":"112.5","verdict":"warning","expected":"down-right","observed":"down-right with subtle horizontal cue","horizontalEvidence":"head remains on screen-right side of the loop","verticalEvidence":"lowered eyes and chin","reason":"blind horizontal/vertical cues were subtle at unlabeled display size"},
+    {"direction":"135","verdict":"warning","expected":"down-right","observed":"down-right with subtle horizontal cue","horizontalEvidence":"right-facing cheek and nose remain visible","verticalEvidence":"downcast pupils and head pitch","reason":"blind horizontal cue was ambiguous but labeled frame is in the correct quadrant"},
+    {"direction":"157.5","verdict":"warning","expected":"down-right","observed":"down-right near the down cardinal","horizontalEvidence":"small residual screen-right face bias","verticalEvidence":"strong downward eyes and head pitch","reason":"near-cardinal horizontal component is intentionally subtle"},
+    {"direction":"180","verdict":"pass","expected":"down","observed":"down","horizontalEvidence":"centered with no lateral claim","verticalEvidence":"closed/lowered eyes and bowed head","reason":"clear down cardinal"},
+    {"direction":"202.5","verdict":"warning","expected":"down-left","observed":"down-left near the down cardinal","horizontalEvidence":"small screen-left face bias begins after 180","verticalEvidence":"strong downward eyes and head pitch","reason":"blind horizontal cue was ambiguous but labeled transition begins toward left without reversal"},
+    {"direction":"225","verdict":"warning","expected":"down-left","observed":"down-left","horizontalEvidence":"nose and face plane point screen-left","verticalEvidence":"eyes remain lowered","reason":"blind vertical cue was ambiguous at small size but labeled frame preserves both axes"},
+    {"direction":"247.5","verdict":"warning","expected":"down-left","observed":"down-left","horizontalEvidence":"strong screen-left profile","verticalEvidence":"slightly lowered gaze before the 270 cardinal","reason":"vertical cue is subtle near left cardinal"},
+    {"direction":"270","verdict":"pass","expected":"left","observed":"left","horizontalEvidence":"nose, mouth and face plane point screen-left","verticalEvidence":"level gaze","reason":"clear left cardinal"},
+    {"direction":"292.5","verdict":"warning","expected":"up-left","observed":"up-left","horizontalEvidence":"strong screen-left profile","verticalEvidence":"gaze begins rising after 270","reason":"blind vertical cue was subtle but labeled loop enters the correct quadrant"},
+    {"direction":"315","verdict":"pass","expected":"up-left","observed":"up-left","horizontalEvidence":"nose and face surface point screen-left","verticalEvidence":"eyes and chin lift","reason":"both axes are readable"},
+    {"direction":"337.5","verdict":"pass","expected":"up-left","observed":"up-left near the up cardinal","horizontalEvidence":"residual screen-left profile remains visible","verticalEvidence":"lifted gaze and face pitch","reason":"clear final transition toward 000 without reversal"}
+  ]
+}
+
